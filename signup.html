@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+    <h1>Sign UP for Peak Fitness</h1>
+
+    <form id="signup-form">
+        <input id="name" type="text" placeholder="Full Name">
+
+        <input id="email" type="email" placeholder="Email">
+
+        <input id="phone" type="tel" placeholder="Phone Number">
+
+        <select id="membership">
+            <option value="">Select a Membership</option>
+            <option value="Basic">Basic Plan</option>
+            <option value="Premium">Premium Plan</option>
+            <option value="Elite">Elite Plan</option>
+        </select>
+
+        <button type="submit">Create Membership</button>
+    </form>
+
+    <p id="success-message"></p>
+
+    <script src="signup.js"></script>
+</body>
+</html>
